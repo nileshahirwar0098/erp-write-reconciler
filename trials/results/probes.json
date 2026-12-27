@@ -1,0 +1,124 @@
+{
+ "versions": {
+  "frappe": "16.68.0",
+  "erpnext": "16.64.1"
+ },
+ "at": "2026-12-27 20:24:57",
+ "results": [
+  {
+   "claim": "an update that carries the modified value it read is refused once the record has changed",
+   "holds": true,
+   "saw": "417 TimestampMismatchError"
+  },
+  {
+   "claim": "the refused update left the other person's change in place",
+   "holds": true,
+   "saw": "item_name = 'set by the consultant'"
+  },
+  {
+   "claim": "the same update without the modified value goes through and overwrites that change",
+   "holds": true,
+   "saw": "ok; item_name = 'set by the agent'"
+  },
+  {
+   "claim": "the change history names who changed which fields",
+   "holds": true,
+   "saw": "[{\"owner\": \"consultant@example.com\", \"fields\": [\"item_name\"]}, {\"owner\": \"agent@example.com\", \"fields\": [\"item_name\"]}]"
+  },
+  {
+   "claim": "of two such updates sent together, exactly one is applied (20 rounds)",
+   "holds": true,
+   "saw": "20 of 20 rounds gave one ok and one 417; other results: []"
+  },
+  {
+   "claim": "a second Item with the same item code is refused",
+   "holds": true,
+   "saw": "409 DuplicateEntryError"
+  },
+  {
+   "claim": "a second Customer with the same name is NOT refused: ERPNext adds a suffix",
+   "holds": true,
+   "saw": "ok; records: ['RC Probe 50E43E', 'RC Probe 50E43E - 1']"
+  },
+  {
+   "claim": "the same Journal Entry sent twice makes two vouchers",
+   "holds": true,
+   "saw": "2 vouchers"
+  },
+  {
+   "claim": "with a unique field, the second create with the same key is refused",
+   "holds": true,
+   "saw": "417 UniqueValidationError"
+  },
+  {
+   "claim": "of two creates with one key sent together, exactly one voucher is made (20 rounds)",
+   "holds": true,
+   "saw": "20 of 20; other results: []"
+  },
+  {
+   "claim": "a field the doctype does not have is dropped without an error",
+   "holds": true,
+   "saw": "created RC-P50E43E-B; no_such_field present: False"
+  },
+  {
+   "claim": "a submit that carries a stale modified value is refused",
+   "holds": true,
+   "saw": "417 TimestampMismatchError"
+  },
+  {
+   "claim": "PUT with docstatus 1 submits, and the history shows who did it",
+   "holds": true,
+   "saw": "ok; docstatus 1; history [{\"owner\": \"consultant@example.com\", \"docstatus\": null}, {\"owner\": \"agent@example.com\", \"docstatus\": [0, 1]}]"
+  },
+  {
+   "claim": "a submitted Journal Entry has balanced ledger rows",
+   "holds": true,
+   "saw": "problems found: []"
+  },
+  {
+   "claim": "a second submit that carries the modified value from before the first is refused",
+   "holds": true,
+   "saw": "417 TimestampMismatchError"
+  },
+  {
+   "claim": "a second submit with a fresh modified value is accepted, and only moves the timestamp",
+   "holds": true,
+   "saw": "ok; ledger rows 2 -> 2; modified moved: True"
+  },
+  {
+   "claim": "PUT with docstatus 2 cancels, and no ledger row stays live",
+   "holds": true,
+   "saw": "ok; docstatus 2; problems found: []"
+  },
+  {
+   "claim": "a delete leaves a Deleted Document row naming who did it",
+   "holds": true,
+   "saw": "ok; rows: [{\"owner\": \"agent@example.com\", \"creation\": \"2026-12-27 09:54:57.539905\"}]"
+  },
+  {
+   "claim": "deleting it again is refused as not found",
+   "holds": true,
+   "saw": "404 DoesNotExistError"
+  },
+  {
+   "claim": "reading a missing record gives none",
+   "holds": true,
+   "saw": "None"
+  },
+  {
+   "claim": "a create that misses a required field is refused by ERPNext itself",
+   "holds": true,
+   "saw": "417 MandatoryError"
+  },
+  {
+   "claim": "the history row for a change is stamped after the record's own new modified value, so history read since that value includes the change that produced it",
+   "holds": true,
+   "saw": "before 2026-12-27 09:54:56.044626 | record now 2026-12-27 09:54:57.626880 | history row 2026-12-27 09:54:57.640319"
+  },
+  {
+   "claim": "the doctype's own definition says which fields are unique and whether changes are tracked",
+   "holds": true,
+   "saw": "write_key and item_code unique; user_remark and customer_name not; Item tracks changes"
+  }
+ ]
+}

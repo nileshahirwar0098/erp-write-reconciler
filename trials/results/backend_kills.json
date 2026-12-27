@@ -1,0 +1,221 @@
+{
+ "part": "backend_kills",
+ "run": "9137F",
+ "erpnext": {
+  "frappe": "16.68.0",
+  "erpnext": "16.64.1"
+ },
+ "settle_seconds": 6.0,
+ "took_seconds": 97,
+ "summary": {
+  "runs": 10,
+  "right": 10,
+  "wrong": 0,
+  "writes": 156,
+  "killed_mid_run": 10,
+  "requests_without_a_clean_answer": 5,
+  "wrong_ones": []
+ },
+ "trials": [
+  {
+   "seed": 0,
+   "writes": 14,
+   "writes_settled_before_the_kill": 4,
+   "killed_mid_run": true,
+   "docker_steps": {
+    "writes_settled_before_the_kill": 4,
+    "kill backend": 0,
+    "start backend": 0,
+    "restart frontend": 0,
+    "seconds": 5.8
+   },
+   "site_answered_again": true,
+   "requests_without_a_clean_answer": 0,
+   "run": "finished",
+   "stopped_at": null,
+   "right": true,
+   "difference": null,
+   "seconds": 9.3
+  },
+  {
+   "seed": 1,
+   "writes": 18,
+   "writes_settled_before_the_kill": 14,
+   "killed_mid_run": true,
+   "docker_steps": {
+    "writes_settled_before_the_kill": 14,
+    "kill backend": 0,
+    "start backend": 0,
+    "restart frontend": 0,
+    "seconds": 6.0
+   },
+   "site_answered_again": true,
+   "requests_without_a_clean_answer": 1,
+   "run": "finished",
+   "stopped_at": null,
+   "right": true,
+   "difference": null,
+   "seconds": 9.9
+  },
+  {
+   "seed": 2,
+   "writes": 20,
+   "writes_settled_before_the_kill": 5,
+   "killed_mid_run": true,
+   "docker_steps": {
+    "writes_settled_before_the_kill": 5,
+    "kill backend": 0,
+    "start backend": 0,
+    "restart frontend": 0,
+    "seconds": 5.8
+   },
+   "site_answered_again": true,
+   "requests_without_a_clean_answer": 1,
+   "run": "finished",
+   "stopped_at": null,
+   "right": true,
+   "difference": null,
+   "seconds": 9.8
+  },
+  {
+   "seed": 3,
+   "writes": 14,
+   "writes_settled_before_the_kill": 5,
+   "killed_mid_run": true,
+   "docker_steps": {
+    "writes_settled_before_the_kill": 5,
+    "kill backend": 0,
+    "start backend": 0,
+    "restart frontend": 0,
+    "seconds": 5.9
+   },
+   "site_answered_again": true,
+   "requests_without_a_clean_answer": 0,
+   "run": "finished",
+   "stopped_at": null,
+   "right": true,
+   "difference": null,
+   "seconds": 8.6
+  },
+  {
+   "seed": 4,
+   "writes": 15,
+   "writes_settled_before_the_kill": 2,
+   "killed_mid_run": true,
+   "docker_steps": {
+    "writes_settled_before_the_kill": 2,
+    "kill backend": 0,
+    "start backend": 0,
+    "restart frontend": 0,
+    "seconds": 5.9
+   },
+   "site_answered_again": true,
+   "requests_without_a_clean_answer": 0,
+   "run": "finished",
+   "stopped_at": null,
+   "right": true,
+   "difference": null,
+   "seconds": 8.8
+  },
+  {
+   "seed": 5,
+   "writes": 14,
+   "writes_settled_before_the_kill": 5,
+   "killed_mid_run": true,
+   "docker_steps": {
+    "writes_settled_before_the_kill": 5,
+    "kill backend": 0,
+    "start backend": 0,
+    "restart frontend": 0,
+    "seconds": 5.9
+   },
+   "site_answered_again": true,
+   "requests_without_a_clean_answer": 1,
+   "run": "finished",
+   "stopped_at": null,
+   "right": true,
+   "difference": null,
+   "seconds": 9.3
+  },
+  {
+   "seed": 6,
+   "writes": 17,
+   "writes_settled_before_the_kill": 8,
+   "killed_mid_run": true,
+   "docker_steps": {
+    "writes_settled_before_the_kill": 8,
+    "kill backend": 0,
+    "start backend": 0,
+    "restart frontend": 0,
+    "seconds": 5.9
+   },
+   "site_answered_again": true,
+   "requests_without_a_clean_answer": 1,
+   "run": "finished",
+   "stopped_at": null,
+   "right": true,
+   "difference": null,
+   "seconds": 9.7
+  },
+  {
+   "seed": 7,
+   "writes": 14,
+   "writes_settled_before_the_kill": 10,
+   "killed_mid_run": true,
+   "docker_steps": {
+    "writes_settled_before_the_kill": 10,
+    "kill backend": 0,
+    "start backend": 0,
+    "restart frontend": 0,
+    "seconds": 5.9
+   },
+   "site_answered_again": true,
+   "requests_without_a_clean_answer": 1,
+   "run": "finished",
+   "stopped_at": null,
+   "right": true,
+   "difference": null,
+   "seconds": 9.1
+  },
+  {
+   "seed": 8,
+   "writes": 15,
+   "writes_settled_before_the_kill": 10,
+   "killed_mid_run": true,
+   "docker_steps": {
+    "writes_settled_before_the_kill": 10,
+    "kill backend": 0,
+    "start backend": 0,
+    "restart frontend": 0,
+    "seconds": 6.0
+   },
+   "site_answered_again": true,
+   "requests_without_a_clean_answer": 0,
+   "run": "finished",
+   "stopped_at": null,
+   "right": true,
+   "difference": null,
+   "seconds": 9.1
+  },
+  {
+   "seed": 9,
+   "writes": 15,
+   "writes_settled_before_the_kill": 4,
+   "killed_mid_run": true,
+   "docker_steps": {
+    "writes_settled_before_the_kill": 4,
+    "kill backend": 0,
+    "start backend": 0,
+    "restart frontend": 0,
+    "seconds": 5.9
+   },
+   "site_answered_again": true,
+   "requests_without_a_clean_answer": 0,
+   "run": "finished",
+   "stopped_at": null,
+   "right": true,
+   "difference": null,
+   "seconds": 9.2
+  }
+ ]
+}

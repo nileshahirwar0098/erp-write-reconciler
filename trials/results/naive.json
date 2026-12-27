@@ -1,0 +1,950 @@
+{
+ "part": "naive",
+ "run": "9D575",
+ "erpnext": {
+  "frappe": "16.68.0",
+  "erpnext": "16.64.1"
+ },
+ "settle_seconds": 6.0,
+ "caller_timeout_seconds": 1.5,
+ "took_seconds": 34,
+ "summary": {
+  "trials": 140,
+  "errors": 0,
+  "creates": 120,
+  "creates_with_a_duplicate": 80,
+  "duplicate_records": 80,
+  "by_fault": {
+   "drop_request": "0/20 made a duplicate",
+   "gateway_502": "20/20 made a duplicate",
+   "late": "20/20 made a duplicate",
+   "slow_answer": "20/20 made a duplicate",
+   "drop_answer": "20/20 made a duplicate",
+   "none": "0/20 made a duplicate"
+  },
+  "updates": 20,
+  "updates_that_overwrote_the_person": 20
+ },
+ "trials": [
+  {
+   "kind": "Customer",
+   "fault": "drop_request",
+   "tries": 2,
+   "copies": 1,
+   "duplicates": 0
+  },
+  {
+   "kind": "Customer",
+   "fault": "drop_request",
+   "tries": 2,
+   "copies": 1,
+   "duplicates": 0
+  },
+  {
+   "kind": "Customer",
+   "fault": "gateway_502",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Customer",
+   "fault": "gateway_502",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "update",
+   "overwrote_the_person": true
+  },
+  {
+   "kind": "update",
+   "overwrote_the_person": true
+  },
+  {
+   "kind": "Customer",
+   "fault": "late",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Customer",
+   "fault": "late",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Customer",
+   "fault": "slow_answer",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Customer",
+   "fault": "drop_answer",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "none",
+   "tries": 1,
+   "copies": 1,
+   "duplicates": 0
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "drop_answer",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Customer",
+   "fault": "none",
+   "tries": 1,
+   "copies": 1,
+   "duplicates": 0
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "slow_answer",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Customer",
+   "fault": "gateway_502",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "update",
+   "overwrote_the_person": true
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "drop_request",
+   "tries": 2,
+   "copies": 1,
+   "duplicates": 0
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "none",
+   "tries": 1,
+   "copies": 1,
+   "duplicates": 0
+  },
+  {
+   "kind": "Customer",
+   "fault": "none",
+   "tries": 1,
+   "copies": 1,
+   "duplicates": 0
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "drop_answer",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Customer",
+   "fault": "drop_answer",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "slow_answer",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Customer",
+   "fault": "slow_answer",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "update",
+   "overwrote_the_person": true
+  },
+  {
+   "kind": "Customer",
+   "fault": "drop_answer",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "drop_answer",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "none",
+   "tries": 1,
+   "copies": 1,
+   "duplicates": 0
+  },
+  {
+   "kind": "Customer",
+   "fault": "gateway_502",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "drop_answer",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "drop_request",
+   "tries": 2,
+   "copies": 1,
+   "duplicates": 0
+  },
+  {
+   "kind": "Customer",
+   "fault": "drop_answer",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "drop_answer",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Customer",
+   "fault": "late",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "update",
+   "overwrote_the_person": true
+  },
+  {
+   "kind": "Customer",
+   "fault": "gateway_502",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "drop_request",
+   "tries": 2,
+   "copies": 1,
+   "duplicates": 0
+  },
+  {
+   "kind": "Customer",
+   "fault": "late",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Customer",
+   "fault": "slow_answer",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "slow_answer",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "slow_answer",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "late",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "late",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Customer",
+   "fault": "none",
+   "tries": 1,
+   "copies": 1,
+   "duplicates": 0
+  },
+  {
+   "kind": "Customer",
+   "fault": "slow_answer",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "gateway_502",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "update",
+   "overwrote_the_person": true
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "late",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Customer",
+   "fault": "drop_answer",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "late",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Customer",
+   "fault": "none",
+   "tries": 1,
+   "copies": 1,
+   "duplicates": 0
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "slow_answer",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "late",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Customer",
+   "fault": "slow_answer",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "update",
+   "overwrote_the_person": true
+  },
+  {
+   "kind": "update",
+   "overwrote_the_person": true
+  },
+  {
+   "kind": "Customer",
+   "fault": "slow_answer",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Customer",
+   "fault": "none",
+   "tries": 1,
+   "copies": 1,
+   "duplicates": 0
+  },
+  {
+   "kind": "update",
+   "overwrote_the_person": true
+  },
+  {
+   "kind": "Customer",
+   "fault": "none",
+   "tries": 1,
+   "copies": 1,
+   "duplicates": 0
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "drop_request",
+   "tries": 2,
+   "copies": 1,
+   "duplicates": 0
+  },
+  {
+   "kind": "Customer",
+   "fault": "drop_request",
+   "tries": 2,
+   "copies": 1,
+   "duplicates": 0
+  },
+  {
+   "kind": "Customer",
+   "fault": "none",
+   "tries": 1,
+   "copies": 1,
+   "duplicates": 0
+  },
+  {
+   "kind": "update",
+   "overwrote_the_person": true
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "none",
+   "tries": 1,
+   "copies": 1,
+   "duplicates": 0
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "slow_answer",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Customer",
+   "fault": "drop_request",
+   "tries": 2,
+   "copies": 1,
+   "duplicates": 0
+  },
+  {
+   "kind": "Customer",
+   "fault": "drop_request",
+   "tries": 2,
+   "copies": 1,
+   "duplicates": 0
+  },
+  {
+   "kind": "Customer",
+   "fault": "slow_answer",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "update",
+   "overwrote_the_person": true
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "late",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "late",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Customer",
+   "fault": "slow_answer",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Customer",
+   "fault": "gateway_502",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "gateway_502",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "none",
+   "tries": 1,
+   "copies": 1,
+   "duplicates": 0
+  },
+  {
+   "kind": "update",
+   "overwrote_the_person": true
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "gateway_502",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Customer",
+   "fault": "gateway_502",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "update",
+   "overwrote_the_person": true
+  },
+  {
+   "kind": "Customer",
+   "fault": "slow_answer",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Customer",
+   "fault": "drop_answer",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Customer",
+   "fault": "drop_request",
+   "tries": 2,
+   "copies": 1,
+   "duplicates": 0
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "gateway_502",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "none",
+   "tries": 1,
+   "copies": 1,
+   "duplicates": 0
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "gateway_502",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "update",
+   "overwrote_the_person": true
+  },
+  {
+   "kind": "update",
+   "overwrote_the_person": true
+  },
+  {
+   "kind": "Customer",
+   "fault": "drop_request",
+   "tries": 2,
+   "copies": 1,
+   "duplicates": 0
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "none",
+   "tries": 1,
+   "copies": 1,
+   "duplicates": 0
+  },
+  {
+   "kind": "Customer",
+   "fault": "late",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "slow_answer",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "drop_answer",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "drop_request",
+   "tries": 2,
+   "copies": 1,
+   "duplicates": 0
+  },
+  {
+   "kind": "update",
+   "overwrote_the_person": true
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "slow_answer",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "update",
+   "overwrote_the_person": true
+  },
+  {
+   "kind": "Customer",
+   "fault": "drop_request",
+   "tries": 2,
+   "copies": 1,
+   "duplicates": 0
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "drop_request",
+   "tries": 2,
+   "copies": 1,
+   "duplicates": 0
+  },
+  {
+   "kind": "Customer",
+   "fault": "gateway_502",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "gateway_502",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "late",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Customer",
+   "fault": "none",
+   "tries": 1,
+   "copies": 1,
+   "duplicates": 0
+  },
+  {
+   "kind": "Customer",
+   "fault": "late",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Customer",
+   "fault": "late",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "late",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "update",
+   "overwrote_the_person": true
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "slow_answer",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Customer",
+   "fault": "late",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Customer",
+   "fault": "gateway_502",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "gateway_502",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "drop_request",
+   "tries": 2,
+   "copies": 1,
+   "duplicates": 0
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "drop_answer",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "drop_request",
+   "tries": 2,
+   "copies": 1,
+   "duplicates": 0
+  },
+  {
+   "kind": "Customer",
+   "fault": "slow_answer",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "drop_answer",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Customer",
+   "fault": "drop_answer",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Customer",
+   "fault": "gateway_502",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "gateway_502",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "none",
+   "tries": 1,
+   "copies": 1,
+   "duplicates": 0
+  },
+  {
+   "kind": "Customer",
+   "fault": "drop_request",
+   "tries": 2,
+   "copies": 1,
+   "duplicates": 0
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "gateway_502",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "drop_request",
+   "tries": 2,
+   "copies": 1,
+   "duplicates": 0
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "slow_answer",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Customer",
+   "fault": "late",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "none",
+   "tries": 1,
+   "copies": 1,
+   "duplicates": 0
+  },
+  {
+   "kind": "Customer",
+   "fault": "drop_request",
+   "tries": 2,
+   "copies": 1,
+   "duplicates": 0
+  },
+  {
+   "kind": "update",
+   "overwrote_the_person": true
+  },
+  {
+   "kind": "Customer",
+   "fault": "none",
+   "tries": 1,
+   "copies": 1,
+   "duplicates": 0
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "late",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "drop_answer",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Customer",
+   "fault": "none",
+   "tries": 1,
+   "copies": 1,
+   "duplicates": 0
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "drop_answer",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "gateway_502",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "none",
+   "tries": 1,
+   "copies": 1,
+   "duplicates": 0
+  },
+  {
+   "kind": "Customer",
+   "fault": "drop_answer",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Journal Entry",
+   "fault": "drop_request",
+   "tries": 2,
+   "copies": 1,
+   "duplicates": 0
+  },
+  {
+   "kind": "Customer",
+   "fault": "drop_answer",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "update",
+   "overwrote_the_person": true
+  },
+  {
+   "kind": "Customer",
+   "fault": "late",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  },
+  {
+   "kind": "Customer",
+   "fault": "drop_answer",
+   "tries": 2,
+   "copies": 2,
+   "duplicates": 1
+  }
+ ]
+}
